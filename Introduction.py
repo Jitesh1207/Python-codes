@@ -1,0 +1,1 @@
+print("\t\t\t\t\t\t\t************** Introduction ************** \n\t\t\t\t\t\t\t| Name\t\t  : Jitesh pancholi\t |\n\t\t\t\t\t\t\t| Roll No.\t  : 1BAD/24/104\t\t |\n\t\t\t\t\t\t\t| Registration No.: 2024/17250\t\t |\n\t\t\t\t\t\t\t| Batch\t\t  : AI&DS-B1\t\t |\n\t\t\t\t\t\t\t| Address\t  : Jaipur (Rajasthan)\t |")
